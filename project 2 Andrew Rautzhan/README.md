@@ -9,7 +9,7 @@ FraudGuard is an MGIS 355 project by Andrew Rautzhan. It estimates the probabili
 From the repository root, install the pinned dependencies and start the app with Python 3.12.
 
 ```bash
-python -m pip install -r "project 2 Andrew Rautzhan/requirements.txt"
+python -m pip install -r requirements.txt
 python -m streamlit run "project 2 Andrew Rautzhan/app.py"
 ```
 
