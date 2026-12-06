@@ -13,9 +13,9 @@ python -m pip install -r "project 2 Andrew Rautzhan/requirements.txt"
 python -m streamlit run "project 2 Andrew Rautzhan/app.py"
 ```
 
-## Connect the training outputs
+## Trained model
 
-Save `model.joblib` and `model_info.json` beside `app.py`. Use the scikit-learn version pinned in `requirements.txt`. The app shows a setup message until both files are present.
+The fitted random forest and its evaluation metadata are included beside `app.py`. The app uses a validation-selected review threshold of 19.36%. See the [model card](model_card.md) for the training decisions, held-out results, and limits.
 
 - `model.joblib` is the fitted classifier or preprocessing pipeline. It accepts a DataFrame in training feature order and exposes `predict_proba` and `classes_` with fraud labeled `1`.
 - `model_info.json` contains `sklearn_version`, the ordered `features` list, and `feature_ranges`. Each feature has numeric `min`, `max`, and `example` values. Derive the bounds from training data and use one representative training row for the example values.
