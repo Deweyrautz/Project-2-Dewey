@@ -22,4 +22,4 @@ The fitted random forest and its evaluation metadata are included beside `app.py
 - Include the validation-selected `threshold`, the integer `cost_fn` and `cost_fp` in dollars, and a `weakest_segment` string that names the segment, metric, and measured value.
 - Include a `thresholds` list with one row per distinct threshold, including the validation-selected value. Each row contains numeric `threshold` and integer `tn`, `fp`, `fn`, and `tp` from the same held-out test set using the rule `probability >= threshold`. The app uses this table to compare the classifier with the all-legitimate baseline.
 
-For Streamlit Community Cloud, the entry point is `project 2 Andrew Rautzhan/app.py`. The deployed app and video links will be added when available.
+For Streamlit Community Cloud, the entry point is `project 2 Andrew Rautzhan/app.py`. [Open the deployed FraudGuard app](https://fraudguard-dewey.streamlit.app/). The video link will be added when available.
